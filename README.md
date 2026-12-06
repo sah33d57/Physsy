@@ -1,10 +1,10 @@
-- 👋 Hi, I’m @Physsy
-- 👀 I’m interested in backend dev
-- 🌱 I’m currently learning how servers work
-- 💞️ I’m looking to collaborate on coding
-- 📫 How to reach me yungphyssy10@gmail.com
+- 👋 Hi, I’m @Saheed
+- 👀 I’m interested in DevOos
+- 🌱 I’m currently learning AWS cloud platform
+- 💞️ I’m looking to collaborate on cloud
+- 📫 How to reach me saheedjimoh079@gmail.com
 
 <!---
-Physsy/Physsy is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Saheed/Saheed is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
